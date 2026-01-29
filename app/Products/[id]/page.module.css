@@ -1,0 +1,55 @@
+.productcontainer {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    border: 1px solid #eaeaea;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background: white;
+}
+
+.productimage {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    display: block;
+    margin: 0 auto 1.5rem;
+    border-radius: 4px;
+}
+
+.producttitle {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.productprice {
+    font-size: 1.4rem;
+    color: #2a6496;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.productdescription {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.productrating {
+    font-size: 1rem;
+    color: #666;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .productcontainer {
+        padding: 1rem;
+    }
+    .producttitle {
+        font-size: 1.4rem;
+    }
+}

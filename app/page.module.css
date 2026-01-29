@@ -1,0 +1,23 @@
+.topBanner{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.bannerText{
+    font-size: 30px;
+    padding: 10px;
+    padding-bottom: 30px;
+}
+.bannerLink{
+    padding-right: 10px;
+    position: relative;
+    padding-top: 30px;
+    text-align: center;
+}
+.homeText{
+    text-align: center;
+}
